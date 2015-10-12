@@ -167,7 +167,9 @@ All the files you need for the extraction of the target loci (besides the contig
 `python2.7 get_fastas_from_match_counts.py --contigs path/to/contig-folder --locus-db path/to/matches-folder/probe.matches.sqlite --config path/to/matches-folder/config --output path/to/matches-folder/matches.fasta`
 
 
-## Align extracted contig sequences
+## Align extracted contig sequences  
+_align_contigs.py_  
+  
 `python2.7 align_contigs.py --extracted-contigs ../../4_extract_sequences/dataset/complete.fasta --output new_script --taxa 46`  
 
 ![image](https://github.com/AntonelliLab/palm_pipeline/blob/master/images/wrong_contig.JPG)  
