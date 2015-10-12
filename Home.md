@@ -1,6 +1,6 @@
 # From raw Illumina reads to phylogenetic inference
   
-This document contains a detailed workflow for processing Illumina reads from sequence capture libraries, using the scripts from this github repository. The workflow is split into separate steps. Each step uses a different script, which is always listed in _italics_ at the beginning of the respective section. For dependency and version-issues, it is strongly recommendable to use the [anaconda environment] (https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda-2.3.0-Linux-x86_64.sh) for running these scripts, which contains the correct versions of all implemented commands, python packages, etc.  
+This document contains a detailed workflow for processing Illumina reads from sequence capture libraries, using the scripts from this github repository. The workflow is split into separate steps. Each step uses a different script, which is always listed in _italics_ at the beginning of the respective section. To prevent dependency and version-issues, it is strongly recommendable to use the [anaconda environment] (https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda-2.3.0-Linux-x86_64.sh) for running these scripts, which contains the correct versions of all implemented commands, python packages, etc.  
   
 Please make sure to set the conda folder as your default directory. You can do this by editing the .bashrc file in your home directory. To do this, follow the steps below:  
   
