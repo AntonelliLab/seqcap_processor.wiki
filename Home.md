@@ -153,7 +153,7 @@ You can play around with the settings a bit, particularly with the values for `-
 There is a text-file, which is stored in the output-folder with the name `match_table.txt`. Open this file in Excel to get an overview of which exons could be recovered for which samples.  
   
   
-## 5.Extracting Target Contigs
+## 5. Extracting target contigs
   
 _extract_contigs.py_
   
@@ -165,3 +165,7 @@ All the files you need for the extraction of the target loci (besides the contig
   
 ##### Example:
 `python2.7 get_fastas_from_match_counts.py --contigs path/to/contig-folder --locus-db path/to/matches-folder/probe.matches.sqlite --config path/to/matches-folder/config --output path/to/matches-folder/matches.fasta`
+
+
+## Align extracted contig sequences
+python2.7 align_contigs.py --fasta path/to/matches-folder/matches.fasta --taxa 48 --aligner mafft --output-format fasta --output ./alignments --no-trim
