@@ -170,4 +170,4 @@ All the files you need for the extraction of the target loci (besides the contig
 ## Align extracted contig sequences
 `python2.7 align_contigs.py --fasta path/to/matches-folder/matches.fasta --taxa 48 --aligner mafft --output-format fasta --output ./alignments --no-trim`
 
-![Image](http://pasteboard.co/1jPYYENa.jpg)
+![Image](blob:http://pasteboard.co/daaab9fd-e81b-4e15-b612-43cd00a1597b)
