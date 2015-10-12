@@ -170,4 +170,4 @@ All the files you need for the extraction of the target loci (besides the contig
 ## Align extracted contig sequences
 `python2.7 align_contigs.py --fasta path/to/matches-folder/matches.fasta --taxa 48 --aligner mafft --output-format fasta --output ./alignments --no-trim`  
 
-![](https://github.com/github/AntonelliLab/palm_pipeline/images/wrong_contig.JPG)  
+![image](https://github.com/github/AntonelliLab/palm_pipeline/images/wrong_contig.JPG)  
