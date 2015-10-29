@@ -8,13 +8,13 @@ After you installed the package please make sure to set the conda folder as your
 `cd ~`  
 2. open the (hidden) .bashrc file:  
 `nano .bashrc`  
-3. Silence the following two line by adding a # in front of them:  
+3. Silence the following two lines by adding a # in front of them:  
      `#export PATH="/usr/local/bin:/usr/local/jar:$PATH:/usr/local/bin"`  
      `#export CONDA_DEFAULT_ENV=/usr/local/`  
 4. Add the following two lines to the .bashrc file and save the changes. Make sure to give the correct path to the installation path of the anaconda repository. The below command is to be seen as an example which is specific for the computer-cluster Albiorix at Gothenburg University in Sweden:  
      `export PATH="/usr/local/anaconda/bin:/usr/local/anaconda/jar:$PATH:/usr/local/bin"`  
      `export CONDA_DEFAULT_ENV=/usr/local/anaconda`  
-5. To exit the nano test-editor press CTRL+X, then press "Y" in order to save changes and hit ENTER to confirm.  
+5. To exit the nano text-editor press CTRL+X, then press "Y" in order to save changes and hit ENTER to confirm.  
   
 Important Note:  
 Within this work-process you will be generating big amounts of data (>100GB per 48 samples). Please make sure you have enough free data storage available or check with your cluster-administrator where to perform this workflow.  
