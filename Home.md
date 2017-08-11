@@ -2,7 +2,9 @@
 The information below is slightly outdated as the documentation and all example commands are written for an earlier version of `secapr` (seqcap_processor). Please check out out **new documentation** [here](./documentation.ipynb)!!!
 
 However, you may find some useful tips and a very detailed explanation of many of the steps of the `secapr` pipeline in this wiki.
-# ####################################################################
+
+# _________________________________________
+
 # From raw Illumina reads to phylogenetic inference
   
 This document contains a detailed workflow for processing Illumina reads from sequence capture libraries, using the scripts from this github repository. The workflow is split into separate steps. Each step uses a different script, which is always listed in _italics_ at the beginning of the respective section. To prevent dependency and version-issues, it is strongly recommendable to use the [anaconda environment](https://www.continuum.io/why-anaconda) for running these scripts, which contains the correct versions of all implemented commands, python packages, etc. Click on this [link](https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda-2.3.0-Linux-x86_64.sh) to download the anaconda package and install it on your machine/cluster. _Note: Anaconda is readily installed on the Gothenburg University server 'Albiorix'_  
