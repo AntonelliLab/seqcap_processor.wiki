@@ -1,5 +1,5 @@
 # Outdated wiki!!
-The information below is slightly outdated as the documentation and all example commands are written for an earlier version of `secapr` (seqcap_processor). Please check out out **new documentation** [here](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)!!!
+The information below is slightly outdated as the documentation and all example commands are written for an earlier version of `secapr` (seqcap_processor). Please check out our **new documentation** [here](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)!!!
 
 However, you may find some useful tips and a very detailed explanation of many of the steps of the `secapr` pipeline in this wiki.
 
