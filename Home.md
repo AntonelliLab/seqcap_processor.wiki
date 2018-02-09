@@ -1,4 +1,4 @@
-## [Link to documentation](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)
+## [Click on this link to find the documentation](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)
 
 
 :warning: :warning: :warning:
