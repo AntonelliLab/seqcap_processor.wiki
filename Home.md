@@ -1,5 +1,5 @@
 
-😄 + 📗 --> 🤓
+😕 + 📗 --> 🤓
 
 ## [Click here for up-to-date documentation](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)
 
