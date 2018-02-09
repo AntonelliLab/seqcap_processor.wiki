@@ -1,3 +1,6 @@
+## [Link to documentation](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)
+
+
 :warning: :warning: :warning:
 
 # Outdated wiki:
