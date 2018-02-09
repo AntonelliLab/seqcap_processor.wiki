@@ -1,5 +1,5 @@
 
- :green_book: :green_book: :green_book:
+ :simple_smile:  :heavy_plus_sign: :green_book:  :arrow_right: :smile:
 
 ## [Click here for up-to-date documentation](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)
 
