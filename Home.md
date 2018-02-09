@@ -1,5 +1,4 @@
-
-:simple_smile: + :green_book: --> :smile:
+ :simple_smile: + :green_book: --> :smile:
 
 ## [Click here for up-to-date documentation](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)
 
