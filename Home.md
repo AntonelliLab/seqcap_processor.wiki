@@ -1,13 +1,12 @@
-# Outdated wiki!!
-The information below is slightly outdated as the documentation and all example commands are written for an earlier version of `secapr` (seqcap_processor).
-### Please check out our **new documentation** [here](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)!!!
+<div class="alert alert-block alert-warning">
+**Outdated wiki:** The information below constitutes an outdated documentation of the SECAPR pipeline. For the up-to-date documentation and tutorial [click here](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)!!!
+</div>
 
-However, you may find some useful tips and a very detailed explanation of many of the steps of the `secapr` pipeline in this wiki.
+The information below constitutes an outdated documentation of the SECAPR pipeline. For the up-to-date documentation and tutorial [click here](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)!!!
 
-[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat-square)](http://bioconda.github.io/recipes/secapr/README.html)
+However, you may find some useful tips and explanations of many of the steps of the SECAPR pipeline in this wiki.
 
-
-# _________________________________________
+***
 
 # From raw Illumina reads to phylogenetic inference
   
