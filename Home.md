@@ -2,7 +2,7 @@
 
 # Outdated wiki:
 
-The information below constitutes an outdated documentation of the SECAPR pipeline. For the up-to-date documentation and tutorial [click here](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)!!!
+The information in this wiki constitutes an outdated documentation of the SECAPR pipeline. For the up-to-date documentation and tutorial [click here](https://github.com/AntonelliLab/seqcap_processor/blob/master/documentation.ipynb)!!!
 
 :warning: :warning: :warning:
 
